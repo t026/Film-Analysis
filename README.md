@@ -1,5 +1,8 @@
 # Cast star power data
 
+This project aims to develop a method to measure a film's 'star power', given it's cast and crew. Using this star power and other metadata, we will then predict box office gross .
+
+
 The pilot covers films listed on English Wikipedia’s annual American film calendars for 2016–2025. The lists include streaming releases, TV films, documentaries and theatrical releases. Release dates and cast order reflect those listings. Confirm theatrical opening dates and billing before using them in a box-office study.
 
 ## Working with the data
