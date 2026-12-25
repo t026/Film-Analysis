@@ -1,0 +1,26 @@
+# Local Python environments and settings
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Python, Jupyter and development tool caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Downloaded archives and outputs from the cleaning pipeline
+/data/raw/
+/data/processed/
+*.partial
+
+# Local experiments and machine-specific files
+/work/
+.DS_Store
+.idea/
+.vscode/
+*.log
